@@ -17,8 +17,8 @@
     "pdfjs-dist": "6.5.438",
     "ag-psd": "34.2.3",
     "utif": "3.1.0",
-    "esbuild": "0.25.12",
-    "playwright": "1.56.1",
+    "esbuild": "0.28.2",
+    "playwright": "1.65.1",
     "pscat": "0.7.1",
     "illustrator-pgf": "0.1.0",
     "fzstd": "0.1.1"
