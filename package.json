@@ -15,11 +15,11 @@
   },
   "devDependencies": {
     "pdfjs-dist": "6.5.438",
-    "ag-psd": "34.2.3",
+    "ag-psd": "34.2.4",
     "utif": "3.1.0",
-    "esbuild": "0.25.12",
-    "playwright": "1.56.1",
-    "pscat": "0.7.1",
+    "esbuild": "0.28.2",
+    "playwright": "1.65.2",
+    "pscat": "0.8.0",
     "illustrator-pgf": "0.1.0",
     "fzstd": "0.1.1"
   }
