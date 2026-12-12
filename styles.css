@@ -16,3 +16,17 @@ main{max-width:1800px;padding:12px 20px}.intro{display:flex;align-items:center;j
 @media(max-width:380px){.page-nav{grid-template-columns:44px 1fr 44px;grid-template-areas:"first jump last" "prev jump next" "range range range" "direction direction direction"}.page-nav #first{grid-area:first}.page-nav #prev{grid-area:prev}.page-nav #next{grid-area:next}.page-nav #last{grid-area:last}.page-nav .page-jump{grid-area:jump}.page-nav #page-range{grid-area:range}.page-nav .reading-direction{grid-area:direction}.page-jump form{justify-content:center}.page-jump{flex-direction:column}}
 
 .page-nav input[type=range]{min-height:44px;touch-action:pan-y}.page-nav button:disabled{opacity:.45}.page-nav[hidden]{display:none!important}.statusbar .help{line-height:1.35}.viewer.expanded .page-nav{overflow:visible}@media(max-height:470px) and (orientation:landscape){.viewer.expanded .page-nav{grid-template-columns:44px minmax(44px,1fr) auto minmax(44px,1fr) 44px;grid-template-areas:none}.viewer.expanded .page-nav>*{grid-area:auto}.viewer.expanded .page-jump{flex-direction:row}}
+
+.skip-link {
+  position: fixed;
+  z-index: 1000;
+  inset-block-start: .75rem;
+  inset-inline-start: .75rem;
+  padding: .65rem .9rem;
+  border-radius: .5rem;
+  background: var(--surface, var(--panel-bg, Canvas));
+  color: var(--accent-ink, var(--accent-text, LinkText));
+}
+.skip-link:not(:focus) { clip-path: inset(50%); }
+.skip-link:focus-visible { outline: 3px solid var(--focus, currentColor); outline-offset: 2px; }
+@media print { .skip-link { display: none; } }
