@@ -1,5 +1,11 @@
 # 進捗
 
+## 2026-12-12 配信完了
+
+- 本番は `9cd6b64`。キーボード用スキップリンクとSVGの試験対応を含む。Pages用ビルド、配布物の検証、SVG・JTDのブラウザ試験、配信が通過。 [配信ログ](https://github.com/edi-tool/file-viewer/actions/runs/48914146698)
+- 公開画面のEdge（320px・1280px）で、Tab→Enterの移動、合成SVGの描画、テキスト表示を確認。試験中に外部オリジンとの通信はなく、LICENSE・NOTICE・JTD用WASMはHTTP 200。 [edi-tool共通の作業記録](https://github.com/edi-tool/.github/blob/main/records/2026-12-12-ui-review.md#ファイル閲覧さんの本番配信)
+- 今回の配信作業は完了。スマホ実機と実ファイルによる受入確認は [Issue #1](https://github.com/edi-tool/file-viewer/issues/1) に引き継ぐ。
+
 ## 2026-12-12 キーボード操作
 
 - ページ先頭のスキップリンクから主操作領域へ移動できるようにした。
